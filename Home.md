@@ -1,4 +1,4 @@
-WebSocket: wss://chess-backend-z5zcxlf3rq-ew.a.run.app/
+WebSocket: `wss://chess-backend-z5zcxlf3rq-ew.a.run.app/`
 
 To connect two clients (host and attendee):
 
