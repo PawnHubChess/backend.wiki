@@ -20,13 +20,13 @@ To connect two clients (host and attendee):
     ```json
     {
       "type": "accept-attendee-request", 
-      "clientId": "$CLIENT",
+      "clientId": "$CLIENT"
     }
     ```
     Alternatively, you can decline the request
     ```json
     {
       "type": "decline-attendee-request", 
-      "clientId": "$CLIENT",
+      "clientId": "$CLIENT"
     }
     ```
