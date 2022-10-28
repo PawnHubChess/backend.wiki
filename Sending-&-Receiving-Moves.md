@@ -1,6 +1,6 @@
 # Sending & Receiving Moves: WIP
 
-## Send a move: `send-move`
+## Make a move: `send-move`
 To send a move, simply provide the field from which a piece is being moved and where to.
 ```json
 {
@@ -10,7 +10,7 @@ To send a move, simply provide the field from which a piece is being moved and w
 }
 ```
 
-## Send-Move Response
+### Send-Move Response
 The server will reply with whether the move has been accepted and relayed or not.
 ```json
 {
@@ -22,6 +22,16 @@ The server will reply with whether the move has been accepted and relayed or not
 ```json
 {
   "type": "reject-move",
+  "from": "A2",
+  "to": "A4"
+}
+```
+
+## Receive a move: `receive-move`
+The server will send you a message when the other player has made their move.
+```json
+{
+  "type": "receive-move",
   "from": "A2",
   "to": "A4"
 }
